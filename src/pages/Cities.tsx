@@ -553,7 +553,7 @@ export default function Cities() {
       {cityModal && (
         <Modal title="Add City" onClose={() => setCityModal(false)}>
           <p style={{ fontSize: 13, color: '#64748B', marginBottom: 14 }}>
-            Define a city where Palei Solutions operates. Services can have city-specific price overrides.
+            Define a city where Bibek Enterprises operates. Services can have city-specific price overrides.
           </p>
           <form onSubmit={createCity}>
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12, marginBottom: 12 }}>

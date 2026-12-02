@@ -180,7 +180,7 @@ export default function Invoices() {
     const fmt2 = (n: any) => `₹${(n || 0).toLocaleString('en-IN', { minimumFractionDigits: 0, maximumFractionDigits: 0 })}`
     
     const msg = [
-      `*Invoice from Palei Solutions* 🧾`,
+      `*Invoice from Bibek Enterprises* 🧾`,
       ``,
       `Invoice No: *${inv.invoice_number || '—'}*`,
       `Customer: ${inv.customer_name || '—'}`,
@@ -191,7 +191,7 @@ export default function Invoices() {
       `Please find your invoice PDF attached.`,
       `For any queries, please contact us.`,
       ``,
-      `Thank you for choosing Palei Solutions! 🙏`,
+      `Thank you for choosing Bibek Enterprises! 🙏`,
     ].join('\n')
 
     // Open PDF in new tab so admin can attach/share manually

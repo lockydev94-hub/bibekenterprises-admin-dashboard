@@ -21,7 +21,7 @@ interface FieldDef {
 const FIELDS: Record<TabKey, FieldDef[]> = {
   Platform: [],  // rendered separately with image uploaders
   General: [
-    { key: 'app_name',         label: 'App Name',         type: 'text',  placeholder: 'Palei Solutions' },
+    { key: 'app_name',         label: 'App Name',         type: 'text',  placeholder: 'Bibek Enterprises' },
     { key: 'support_phone',    label: 'Support Phone',    type: 'text',  placeholder: '+91 98765 43210' },
     { key: 'support_email',    label: 'Support Email',    type: 'email', placeholder: 'support@palei.in' },
     { key: 'business_address', label: 'Business Address', type: 'textarea', placeholder: '123, Main Street, Bhubaneswar' },
@@ -52,7 +52,7 @@ const FIELDS: Record<TabKey, FieldDef[]> = {
     { key: 'email_username',    label: 'Email Username',      type: 'email',    placeholder: 'noreply@yourdomain.com' },
     { key: 'email_password',    label: 'Email Password',      type: 'password', hint: 'Enter new value to update.' },
     { key: 'from_email',        label: 'From Email',          type: 'email',    placeholder: 'noreply@palei.in' },
-    { key: 'from_name',         label: 'From Name',           type: 'text',     placeholder: 'Palei Solutions' },
+    { key: 'from_name',         label: 'From Name',           type: 'text',     placeholder: 'Bibek Enterprises' },
   ],
   Security: [
     { key: 'otp_expiry_minutes',  label: 'OTP Expiry (minutes)',    type: 'number', placeholder: '10' },

@@ -13,7 +13,7 @@ interface PlatformBrand {
 }
 
 const DEFAULTS: PlatformBrand = {
-  app_name:      'Palei Admin',
+  app_name:      'Bibek Admin',
   tagline:       'Management Console',
   logo_url:      '',
   favicon_url:   '',
@@ -139,7 +139,7 @@ export default function Login() {
           </button>
         </form>
         <p style={{ textAlign:'center', color:'#94A3B8', fontSize:12, marginTop:24, marginBottom:0 }}>
-          Palei Solutions © {new Date().getFullYear()} · Admin Portal
+          Bibek Enterprises © {new Date().getFullYear()} · Admin Portal
         </p>
       </div>
     </div>

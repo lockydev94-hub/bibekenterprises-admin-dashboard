@@ -73,7 +73,7 @@ export function Sidebar() {
     }}>
       {/* Logo */}
       <div style={{ padding: '18px 16px 12px', borderBottom: '1px solid rgba(255,255,255,0.07)', flexShrink: 0 }}>
-        <div style={{ fontWeight: 700, fontSize: 17, color: '#fff', letterSpacing: 0.3 }}>Palei Solutions</div>
+        <div style={{ fontWeight: 700, fontSize: 17, color: '#fff', letterSpacing: 0.3 }}>Bibek Enterprises</div>
         <div style={{ fontSize: 11, color: '#475569', marginTop: 2 }}>Admin Portal</div>
       </div>
 

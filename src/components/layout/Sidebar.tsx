@@ -208,7 +208,7 @@ export default function Sidebar() {
                 fontWeight: 700, fontSize: 13, color: '#fff',
                 overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap',
               }}>
-                {settings.app_name || 'Palei Admin'}
+                {settings.app_name || 'Bibek Admin'}
               </div>
               <div style={{ fontSize: 10, color: '#475569', marginTop: 1 }}>
                 {settings.tagline || 'Management Console'}

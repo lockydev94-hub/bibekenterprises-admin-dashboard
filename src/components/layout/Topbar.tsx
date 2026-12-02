@@ -350,7 +350,7 @@ export default function Topbar() {
     }}>
       {/* Left: Breadcrumb */}
       <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-        <span style={{ fontSize: 12, color: '#94A3B8' }}>{settings.app_name || 'Palei Solutions'}</span>
+        <span style={{ fontSize: 12, color: '#94A3B8' }}>{settings.app_name || 'Bibek Enterprises'}</span>
         <span style={{ color: '#CBD5E1', fontSize: 14 }}>/</span>
         <span style={{ fontSize: 14, fontWeight: 600, color: '#0F172A' }}>{label}</span>
       </div>

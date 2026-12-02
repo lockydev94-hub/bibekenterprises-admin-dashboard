@@ -1543,7 +1543,7 @@ function DomainForm({ form, setForm, slugify }: {
       <div style={{ display:'grid', gridTemplateColumns:'1fr 1fr', gap:12 }}>
         <div>
           <label style={{ fontSize:12, fontWeight:600, color:'#374151', display:'block', marginBottom:4 }}>Domain Name *</label>
-          <input className="input" value={form.name} placeholder="Palei Solutions"
+          <input className="input" value={form.name} placeholder="Bibek Enterprises"
             onChange={e => setForm((p: any) => ({ ...p, name: e.target.value, slug: p.slug || slugify(e.target.value) }))} />
         </div>
         <div>
@@ -1914,19 +1914,19 @@ function ProfileEditModal({ form, setForm, brand, saving, onSave, onClose }: {
 
           {section === 'invoice' && (
             <>
-              {field('Legal Business Name', 'business_legal_name', 'Palei Solutions Private Limited', 'Appears on invoices and GST receipts')}
+              {field('Legal Business Name', 'business_legal_name', 'Bibek Enterprises Private Limited', 'Appears on invoices and GST receipts')}
               {grid2(
                 field('GSTIN',          'gstin',          '21XXXXXXXXXXXXX'),
                 field('PAN Number',     'pan_number',     'ABCDE1234F'),
                 field('Invoice Prefix', 'invoice_prefix', 'PAL', 'e.g. PAL → PAL-2025-0001'),
-                field('UPI ID',         'upi_id',         'palei@upi'),
+                field('UPI ID',         'upi_id',         'bibek@upi'),
               )}
               <div style={{ marginTop: 8, marginBottom: 8, padding: '10px 14px',
                 background: '#F8FAFC', borderRadius: 8, fontSize: 12,
                 fontWeight: 700, color: '#64748B', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
                 Bank Account Details
               </div>
-              {field('Account Holder Name', 'bank_account_name', 'Palei Solutions Pvt Ltd')}
+              {field('Account Holder Name', 'bank_account_name', 'Bibek Enterprises Pvt Ltd')}
               {grid2(
                 field('Account Number', 'bank_account_number', '1234567890'),
                 field('IFSC Code',      'bank_ifsc',           'SBIN0001234'),
@@ -1940,7 +1940,7 @@ function ProfileEditModal({ form, setForm, brand, saving, onSave, onClose }: {
             <>
               {field('Tagline',        'tagline',        'Your Trusted Home Appliance Partner', 'Short one-line description shown in hero section and footer')}
               {field('About (Short)',  'about_short',    'We provide...', '2–3 lines shown in website footer', 'textarea')}
-              {field('Copyright Text', 'copyright_text', '© 2025 Palei Solutions. All rights reserved.', 'Shown at the bottom of every page')}
+              {field('Copyright Text', 'copyright_text', '© 2025 Bibek Enterprises. All rights reserved.', 'Shown at the bottom of every page')}
             </>
           )}
         </div>

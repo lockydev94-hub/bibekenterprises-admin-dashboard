@@ -2643,7 +2643,7 @@ async function generateQuotationPDF(q: any): Promise<void> {
 
   // Domain branding
   const brandColor = domainProfile?.brand_color || '#1B4FD8'
-  const domainName = domainProfile?.business_legal_name || q.domain_name || 'Palei Solutions'
+  const domainName = domainProfile?.business_legal_name || q.domain_name || 'Bibek Enterprises'
   const domainPhone = domainProfile?.support_phone || ''
   const domainEmail = domainProfile?.support_email || ''
   const domainAddress = [domainProfile?.office_address, domainProfile?.office_city, domainProfile?.office_state].filter(Boolean).join(', ')

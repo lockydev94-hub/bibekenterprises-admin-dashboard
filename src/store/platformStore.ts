@@ -21,7 +21,7 @@ export interface PlatformSettings {
 }
 
 const DEFAULTS: PlatformSettings = {
-  app_name:      'Palei Solutions',
+  app_name:      'Bibek Enterprises',
   tagline:       'Home Services Platform',
   logo_url:      '',
   favicon_url:   '',
